@@ -1,0 +1,42 @@
+# Configuration GoRecord
+# Généré automatiquement - Ne pas modifier manuellement
+
+[audio]
+backend = wasapi
+buffer_size = 128
+sample_rate = 48000
+bitrate = 128
+noise_gate = true
+compression = true
+input_gain = 1.0
+output_gain = 1.0
+monitoring = false
+input_device = 
+output_device = 
+
+[discord]
+token = 
+api_base = https://discord.com/api/v9
+gateway_url = 
+memory_db = false
+autoconnect = false
+user_agent = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+concurrent_requests = 20
+
+[ui]
+theme = dark
+css_file = main.css
+animations = true
+custom_emojis = true
+stock_emojis = true
+font_scale = 1.0
+save_state = true
+hide_to_tray = false
+alt_menu = false
+language = fr
+
+[notifications]
+enabled = true
+play_sound = true
+show_preview = true
+mention_sound = true
